@@ -1,0 +1,4 @@
+anthropic>=2.25
+pydantic>=2
+pillow>=11
+python-dotenv>=1
